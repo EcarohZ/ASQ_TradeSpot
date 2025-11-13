@@ -1,0 +1,27 @@
+<Stories><List>	
+<!--系统使用，不能修改-->
+
+	<Story Name="Story_yaoqinghan" Parent="BaseFillingStory">
+		<DisplayName></DisplayName>
+		<Desc>是否使用邀请函邀请行商？</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>邀请行商</Display>
+				<OKResult>
+					<![CDATA[
+						story:RemoveBindItem();
+						xianzai=CS.WorldLuaHelper().DaySecond
+						CS.XiaWorld.TradeMgr.Instance.WalkTrader:AddTraderNpc(tostring(xianzai))
+						me:AddMsg(XT("行商已到，请注意招待"));
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>先不邀请了</Display>
+				<OKResult></OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+</List></Stories>

@@ -1,0 +1,20 @@
+<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="Item_yaoqinghan" Parent="MaterialBase">
+		<ThingName>邀请函</ThingName>
+		<TexPath>res\Sprs\object\object_xinfeng</TexPath>	
+		<Desc>邀请行商的函件</Desc>
+		<Flammability>
+			<Flammability>0</Flammability>
+		</Flammability>
+		<Item Lable="Treasure">
+			<NotFengshuiItem>1</NotFengshuiItem>
+			<NotRandom>1</NotRandom>
+			<FabaoSuffix>卷</FabaoSuffix>			
+		</Item>
+		<StoryBnts>
+			<li Name="使用" Desc="邀请行商" Story="Story_yaoqinghan" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+		</StoryBnts>
+	</ThingDef>
+	
+</List></ThingDefs>

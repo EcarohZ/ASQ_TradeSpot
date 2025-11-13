@@ -1,0 +1,36 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Building" Name="Fillxirangtu" Parent="FillBase">	
+		<Color>006550E5</Color>
+		<ThingName>息壤术土</ThingName>
+		<Desc>以灵晶为引，向帝尧祈求恩赐息壤改造土地。</Desc>
+		<Building>
+			<FillTarrain>xirangtu</FillTarrain>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<BeMade>
+				<WorkToMake>100</WorkToMake>
+				<CostItems>
+				<Item name="Item_LingCrystal" count="1"/>
+			</CostItems>
+			</BeMade>
+		</Building>
+	</ThingDef>
+	
+	<ThingDef Type="Building" Name="Fillxirangshui" Parent="FillBase">	
+		<Color>2EE2E8FF</Color>
+		<ThingName>息壤术水</ThingName>
+		<Desc>以灵晶为引，向帝尧祈求恩赐息壤改造水域。</Desc>
+		<Building>
+			<FillTarrain>xirangshui</FillTarrain>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<BeMade>
+				<WorkToMake>100</WorkToMake>
+				<CostItems>
+				<Item name="Item_LingCrystal" count="1"/>
+				<Item name="Item_Water" count="100"/>
+			</CostItems>
+			</BeMade>
+		</Building>
+	</ThingDef>
+
+</List></ThingDefs>
